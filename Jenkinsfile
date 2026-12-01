@@ -2,8 +2,8 @@ pipeline {
     agent any
 
     environment {
-        DOCKER_IMAGE = 'kishore0703/exp5.0'
-        DOCKER_CREDENTIALS = 'dockerhub_credentials'
+        DOCKER_IMAGE = 'kishore0703/exp5.00'
+        DOCKER_CREDENTIALS = 'dockerhub_cred'
     }
 
     stages {
@@ -32,7 +32,7 @@ pipeline {
             steps {
                 withCredentials([
                     usernamePassword(
-                        credentialsId: 'dockerhub_credentials',
+                        credentialsId: 'dockerhub_cred',
                         usernameVariable: 'DOCKER_USER',
                         passwordVariable: 'DOCKER_PASS'
                     )
